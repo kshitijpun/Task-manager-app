@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:8080/api";
+const API_BASE = "https://your-railway-url/api";
 
 export function getToken() {
   return localStorage.getItem("ttm_token");
